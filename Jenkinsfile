@@ -94,7 +94,7 @@ spec:
                             
                             # Clone the infrastructure repository securely using the token
                             git clone https://${GITHUB_USER}:${GITHUB_TOKEN}@${GITOPS_REPO} gitops-dir
-                            cd gitops-dir/gitops-repo/app
+                            cd gitops-dir/09_argocd/gitops-repo/app
                             
                             # Dynamically update the image tag in deployment.yaml
                             sed -i "s|${REGISTRY_IMAGE}:.*|${REGISTRY_IMAGE}:${IMAGE_TAG}|g" deployment.yaml
